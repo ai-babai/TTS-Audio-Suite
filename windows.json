@@ -1,0 +1,56 @@
+{
+  "commit": "ab5f6f8cf14171adc76961acfc3a4b2b17b704a6",
+  "platform": "Windows 11 x64, 4 GiB RAM, CPU",
+  "validation": "Independent Windows VM with Chrome. Outbound traffic blocked for the Python process. Fresh ComfyUI processes used for saved workflow replay.",
+  "cases": [
+    {
+      "case": "final-cold-silence",
+      "status": "success",
+      "expected": "success",
+      "prompt_id": "0e02fe80-5690-4f7a-b2c2-bf74998330cd",
+      "elapsed_seconds": 0.562
+    },
+    {
+      "case": "final-speech-ffmpeg-missing",
+      "status": "error",
+      "expected": "error",
+      "prompt_id": "f61b371d-2c51-42d5-8f53-6f4e5a114988",
+      "elapsed_seconds": 0.531
+    },
+    {
+      "case": "final-speech-ru",
+      "status": "success",
+      "expected": "success",
+      "prompt_id": "cc6c4df7-e39f-44bb-a637-6a861673866e",
+      "elapsed_seconds": 11.563
+    },
+    {
+      "case": "final-late-ru",
+      "status": "success",
+      "expected": "success",
+      "prompt_id": "4f246745-f5b3-4350-8d10-e05387fe8efc",
+      "elapsed_seconds": 3.172
+    },
+    {
+      "case": "frozen-saved-pytorch",
+      "status": "success",
+      "expected": "success",
+      "prompt_id": "de4a9dc9-f7ce-4789-b0fe-20c6bc432e80",
+      "elapsed_seconds": 11.375
+    },
+    {
+      "case": "frozen-saved-legacy-onnx",
+      "status": "success",
+      "expected": "success",
+      "prompt_id": "bcecbc6d-db85-4322-9b83-6b3ad35ff4c0",
+      "elapsed_seconds": 17.937
+    },
+    {
+      "case": "frozen-legacy-onnx-word-rejected",
+      "status": "error",
+      "expected": "error",
+      "prompt_id": "de8a2dae-945d-49f4-8a40-04b3023519db",
+      "elapsed_seconds": 0.563
+    }
+  ]
+}

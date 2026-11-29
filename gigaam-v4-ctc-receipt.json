@@ -1,0 +1,144 @@
+{
+  "commit": "ab5f6f8cf14171adc76961acfc3a4b2b17b704a6",
+  "example_sha256": "d589424b068b6f07ed917adc44606cde713647cf6a5cc112f08961b9d675f911",
+  "comfyui": "0.27.0",
+  "ui_packages": [
+    {
+      "name": "comfyui-frontend-package",
+      "installed": "1.45.21",
+      "required": "1.45.21"
+    },
+    {
+      "name": "comfyui-workflow-templates",
+      "installed": "0.11.9",
+      "required": "0.11.9"
+    },
+    {
+      "name": "comfyui-embedded-docs",
+      "installed": "0.5.8",
+      "required": "0.5.8"
+    }
+  ],
+  "workflow": "GigaAM v4 CTC",
+  "prompt_id": "71dac6b8-e0b2-4312-9161-ecb87699905f",
+  "prompt": {
+    "1": {
+      "inputs": {
+        "precision": "int8",
+        "model_name": "gigaam-v4-ctc",
+        "backend": "pytorch",
+        "device": "cpu",
+        "torch_precision": "float32"
+      },
+      "class_type": "GigaAMASREngineNode",
+      "_meta": {
+        "title": "⚙️ GigaAM ASR Engine"
+      }
+    },
+    "2": {
+      "inputs": {
+        "audio": "ru-sample.wav",
+        "audioUI": "/api/view?filename=ru-sample.wav&type=input&subfolder=&rand=0.22884627941621116"
+      },
+      "class_type": "LoadAudio",
+      "_meta": {
+        "title": "Load Audio"
+      }
+    },
+    "3": {
+      "inputs": {
+        "language": "Russian",
+        "task": "transcribe",
+        "timestamps": "word",
+        "chunk_size": 30,
+        "overlap": 0,
+        "enable_asr_cache": false,
+        "diarization": false,
+        "engine": [
+          "1",
+          0
+        ],
+        "audio": [
+          "2",
+          0
+        ]
+      },
+      "class_type": "UnifiedASRTranscribeNode",
+      "_meta": {
+        "title": "✏️ ASR Transcribe"
+      }
+    },
+    "4": {
+      "inputs": {
+        "source": [
+          "3",
+          0
+        ]
+      },
+      "class_type": "PreviewAny",
+      "_meta": {
+        "title": "Transcript"
+      }
+    },
+    "5": {
+      "inputs": {
+        "source": [
+          "7",
+          0
+        ]
+      },
+      "class_type": "PreviewAny",
+      "_meta": {
+        "title": "Timed Subtitles"
+      }
+    },
+    "7": {
+      "inputs": {
+        "text": [
+          "3",
+          0
+        ],
+        "asr_timing_data": [
+          "3",
+          1
+        ]
+      },
+      "class_type": "TextToSRTBuilderNode",
+      "_meta": {
+        "title": "📺 Text to SRT Builder"
+      }
+    }
+  },
+  "status": {
+    "status_str": "success",
+    "completed": true,
+    "messages": [
+      [
+        "execution_start",
+        {
+          "prompt_id": "71dac6b8-e0b2-4312-9161-ecb87699905f",
+          "timestamp": 1795989818647
+        }
+      ],
+      [
+        "execution_cached",
+        {
+          "nodes": [],
+          "prompt_id": "71dac6b8-e0b2-4312-9161-ecb87699905f",
+          "timestamp": 1795989818648
+        }
+      ],
+      [
+        "execution_success",
+        {
+          "prompt_id": "71dac6b8-e0b2-4312-9161-ecb87699905f",
+          "timestamp": 1795989819917
+        }
+      ]
+    ]
+  },
+  "transcript": "Не оскверняйте это место, нанося или выцарапывая граффити на объекты вокруг.",
+  "srt": "1\n00:00:00,678 --> 00:00:05,940\nНе оскверняйте это место, нанося или\nвыцарапывая граффити на объекты вокруг.",
+  "history_panel": "Job Queue\nClear queue\nAll\nCompleted\nToday\nJob #0\n1.27s",
+  "page_errors": []
+}

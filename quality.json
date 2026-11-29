@@ -1,0 +1,52 @@
+{
+  "candidate": "ab5f6f8cf14171adc76961acfc3a4b2b17b704a6",
+  "comparison_base": "0aadf7b51c3b7216593ba43c4b1f17c2e79cd3c2",
+  "changed_python_lines": {
+    "covered": 313,
+    "executable": 315,
+    "percent": 99.3651
+  },
+  "gigaam_functions": {
+    "functions": 44,
+    "max_cc": 10,
+    "max_cognitive": 13,
+    "avg_crap_with_line_proxy": 4.3128,
+    "max_crap_with_line_proxy": 10.110706
+  },
+  "existing_shared_functions": {
+    "functions": 3,
+    "max_cc": 18,
+    "max_cognitive": 23,
+    "avg_crap_with_line_proxy": 8.6978,
+    "max_crap_with_line_proxy": 19.0935
+  },
+  "widget": {
+    "executable_statement_lines": 46,
+    "covered_statement_lines": 46,
+    "v8_branches": [
+      33,
+      33
+    ]
+  },
+  "targeted_mutations": [
+    {
+      "mutation": "30-second-boundary",
+      "test": "test_exact_30_sec_is_short_and_v4_hints_do_not_claim_language",
+      "mutant_exit": 1,
+      "restored_exit": 0
+    },
+    {
+      "mutation": "raw-head-substitution",
+      "test": "test_native_heads_absolute_timings_vad_and_release",
+      "mutant_exit": 1,
+      "restored_exit": 0
+    }
+  ],
+  "unit_suite": {
+    "passed": 255,
+    "skipped": 13,
+    "preexisting_failures": 3
+  },
+  "python_checks_passed": 50,
+  "javascript_scenarios_passed": 2
+}

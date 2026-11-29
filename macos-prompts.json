@@ -1,0 +1,32 @@
+{
+  "baseline": "be9d3dc",
+  "candidate": "ab5f6f8cf14171adc76961acfc3a4b2b17b704a6",
+  "cases": {
+    "onnx-legacy-ba": true,
+    "onnx-legacy-revisit": true,
+    "onnx-v4-ru": true,
+    "torch-multi-ba": true,
+    "torch-multi-long": true,
+    "torch-multi-reload": true,
+    "torch-multi-tt": true,
+    "torch-v4-long": true,
+    "torch-v4-russian": true,
+    "torch-v4-silent": true
+  },
+  "empty_model_directory_offline": {
+    "v4": {
+      "prompt_id": "7135c035-6faa-47ec-968f-e8f12b178e8c",
+      "language": null,
+      "formatted_chars": 0,
+      "raw_chars": 0,
+      "segments": 0
+    },
+    "multi": {
+      "prompt_id": "ef58f84a-49b2-40ce-b4a6-057ec04494fa",
+      "language": "ba",
+      "formatted_chars": 0,
+      "raw_chars": 0,
+      "segments": 0
+    }
+  }
+}

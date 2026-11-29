@@ -1,0 +1,204 @@
+{
+  "revision": "ab5f6f8cf14171adc76961acfc3a4b2b17b704a6",
+  "sourcePathsVerified": 19,
+  "stageExitCodes": [
+    0,
+    0
+  ],
+  "gpuChecks": {
+    "cold_silence": true,
+    "normal_status_auto_cuda_fp16": true,
+    "both_short_words_raw_srt": true,
+    "both_long_words_raw_srt_tail": true,
+    "both_short_encoders_on_cuda": true,
+    "both_long_encoders_on_cuda": true,
+    "both_vad_on_cuda": true,
+    "both_status_installed": true,
+    "unload_reduced_vram": true,
+    "reload_ran_cuda_and_returned_same_heads": true
+  },
+  "cpuPolicyChecks": {
+    "physical_cuda_still_visible": true,
+    "auto_resolves_cpu_fp32": true,
+    "explicit_cuda_rejected_by_cpu_mode": true,
+    "auto_speech_really_cpu_fp32": true
+  },
+  "coldChecks": {
+    "empty_e2e_raw_histories": true,
+    "no_weight_files": true,
+    "no_model_or_vad_forward": true,
+    "no_download_load_or_vad_log": true,
+    "models_remained_uninstalled": true
+  },
+  "hardware": "NVIDIA RTX A5000, 24 GiB",
+  "cases": [
+    {
+      "case": "cold-ctc-silence",
+      "checks": {
+        "prompt_success": true,
+        "e2e_empty": true,
+        "no_timed_segments": true,
+        "raw_empty": true
+      },
+      "wordCount": 0,
+      "rawWordCount": 0,
+      "lastWordEnd": null,
+      "srtCueCount": 0
+    },
+    {
+      "case": "cold-multi-34s-silence",
+      "checks": {
+        "prompt_success": true,
+        "e2e_empty": true,
+        "no_timed_segments": true,
+        "raw_empty": true
+      },
+      "wordCount": 0,
+      "rawWordCount": 0,
+      "lastWordEnd": null,
+      "srtCueCount": 0
+    },
+    {
+      "case": "ctc-48s-vad-word-srt",
+      "checks": {
+        "prompt_success": true,
+        "e2e_nonempty": true,
+        "text_matches_timing": true,
+        "raw_nonempty": true,
+        "e2e_segments": true,
+        "e2e_segment_range": true,
+        "e2e_words": true,
+        "e2e_words_range_order": true,
+        "raw_segments": true,
+        "raw_segment_range": true,
+        "raw_words": true,
+        "raw_words_range_order": true,
+        "timed_words_reach_tail": true,
+        "transcript_reaches_final_phrase": true,
+        "srt_has_cues": true,
+        "srt_used_asr_timing": true
+      },
+      "wordCount": 110,
+      "rawWordCount": 110,
+      "lastWordEnd": 47.76,
+      "srtCueCount": 11
+    },
+    {
+      "case": "ctc-ru-word-srt-auto-cpu",
+      "checks": {
+        "prompt_success": true,
+        "e2e_nonempty": true,
+        "text_matches_timing": true,
+        "raw_nonempty": true,
+        "e2e_segments": true,
+        "e2e_segment_range": true,
+        "e2e_words": true,
+        "e2e_words_range_order": true,
+        "raw_segments": true,
+        "raw_segment_range": true,
+        "raw_words": true,
+        "raw_words_range_order": true,
+        "srt_has_cues": true,
+        "srt_used_asr_timing": true
+      },
+      "wordCount": 11,
+      "rawWordCount": 11,
+      "lastWordEnd": 5.940000000000001,
+      "srtCueCount": 1
+    },
+    {
+      "case": "ctc-ru-word-srt-auto-cuda",
+      "checks": {
+        "prompt_success": true,
+        "e2e_nonempty": true,
+        "text_matches_timing": true,
+        "raw_nonempty": true,
+        "e2e_segments": true,
+        "e2e_segment_range": true,
+        "e2e_words": true,
+        "e2e_words_range_order": true,
+        "raw_segments": true,
+        "raw_segment_range": true,
+        "raw_words": true,
+        "raw_words_range_order": true,
+        "srt_has_cues": true,
+        "srt_used_asr_timing": true
+      },
+      "wordCount": 11,
+      "rawWordCount": 11,
+      "lastWordEnd": 5.940000000000001,
+      "srtCueCount": 1
+    },
+    {
+      "case": "multi-48s-vad-word-srt",
+      "checks": {
+        "prompt_success": true,
+        "e2e_nonempty": true,
+        "text_matches_timing": true,
+        "raw_nonempty": true,
+        "e2e_segments": true,
+        "e2e_segment_range": true,
+        "e2e_words": true,
+        "e2e_words_range_order": true,
+        "raw_segments": true,
+        "raw_segment_range": true,
+        "raw_words": true,
+        "raw_words_range_order": true,
+        "timed_words_reach_tail": true,
+        "transcript_reaches_final_phrase": true,
+        "srt_has_cues": true,
+        "srt_used_asr_timing": true
+      },
+      "wordCount": 109,
+      "rawWordCount": 111,
+      "lastWordEnd": 47.68,
+      "srtCueCount": 11
+    },
+    {
+      "case": "multi-ba-reload-after-free",
+      "checks": {
+        "prompt_success": true,
+        "e2e_nonempty": true,
+        "text_matches_timing": true,
+        "raw_nonempty": true,
+        "e2e_segments": true,
+        "e2e_segment_range": true,
+        "e2e_words": true,
+        "e2e_words_range_order": true,
+        "raw_segments": true,
+        "raw_segment_range": true,
+        "raw_words": true,
+        "raw_words_range_order": true,
+        "srt_has_cues": true,
+        "srt_used_asr_timing": true
+      },
+      "wordCount": 5,
+      "rawWordCount": 5,
+      "lastWordEnd": 3.9268173913043474,
+      "srtCueCount": 1
+    },
+    {
+      "case": "multi-ba-word-srt-cuda",
+      "checks": {
+        "prompt_success": true,
+        "e2e_nonempty": true,
+        "text_matches_timing": true,
+        "raw_nonempty": true,
+        "e2e_segments": true,
+        "e2e_segment_range": true,
+        "e2e_words": true,
+        "e2e_words_range_order": true,
+        "raw_segments": true,
+        "raw_segment_range": true,
+        "raw_words": true,
+        "raw_words_range_order": true,
+        "srt_has_cues": true,
+        "srt_used_asr_timing": true
+      },
+      "wordCount": 5,
+      "rawWordCount": 5,
+      "lastWordEnd": 3.9268173913043474,
+      "srtCueCount": 1
+    }
+  ]
+}
